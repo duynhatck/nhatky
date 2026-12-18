@@ -1,5 +1,5 @@
 // Nhật ký bảo trì – service worker: mở được khi mất mạng, có mạng thì tự lấy bản mới
-const CACHE = 'nhatky-bt-v3';
+const CACHE = 'nhatky-bt-v4';
 const SHELL = ['./', './index.html'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
